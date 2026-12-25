@@ -62,72 +62,72 @@ The sector exhibits a **concentrated, oligopolistic core** dominated by cloud hy
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres development platform providing a full-featured PostgreSQL database, authentication, instant APIs, edge functions, realtime subscriptions, and pgvector AI storage.
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source column-oriented OLAP database utilizing SIMD vectorized execution and aggressive columnar compression to query petabytes in milliseconds.
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Cloud-native, MySQL-compatible open-source distributed HTAP database separating stateless SQL compute from TiKV row storage and TiFlash columnar storage for elastic horizontal scale.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Resilient distributed SQL database engineered for horizontal scalability, automated range splitting/rebalancing, and multi-datacenter survivability.
 
-- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey (`valkey-io/valkey`)](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   Linux Foundation-backed, open-source high-performance in-memory key-value and data structure store serving as the community-driven successor to Redis.
 
-- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   Open-source time-series and real-time analytics database engineered as a PostgreSQL extension with automatic hypertable partitioning, columnar compression, and continuous aggregates.
 
-- **[PostgreSQL (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL (`postgres/postgres`)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   Flagship open-source object-relational database renowned for reliability, strict ACID compliance, MVCC concurrency, extensible indexing (GIN, GiST, BRIN, HNSW), and logical/physical replication.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated open-source database clustering system for horizontally sharding MySQL across Kubernetes and cloud regions with VTGate connection pooling and online resharding.
 
-- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB (`questdb/questdb`)](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   High-throughput open-source time-series database built in Java and C++ with zero-GC vectorized SQL execution, InfluxDB Line Protocol ingestion, and out-of-order writes.
 
-- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   High-performance, real-time MPP analytical database based on a vectorized execution engine delivering sub-second multi-table joins and federated lakehouse queries.
 
-- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   Monstrously fast, low-latency C++ wide-column NoSQL database engineered with a shard-per-core Seastar architecture, drop-in compatible with Apache Cassandra and DynamoDB.
 
-- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   Next-generation open-source vectorized MPP analytical database delivering sub-second multi-table joins, real-time upserts, and federated Apache Iceberg/Hive lakehouse queries.
 
-- **[FerretDB (`FerretDB/FerretDB`)](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+- **[FerretDB (`FerretDB/FerretDB`)](https://github.com/FerretDB/FerretDB)** [![GitHub_Stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
   Truly open-source (Apache 2.0) MongoDB-compatible document database engine built on top of PostgreSQL, combining document APIs with enterprise relational reliability.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   High-performance, Apache 2.0-licensed distributed SQL database reusing PostgreSQL's query layer atop a Raft-replicated DocDB storage engine for active-active multi-region resilience.
 
-- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF open-source Kubernetes operator managing the full lifecycle of highly available PostgreSQL clusters with automated failover, rolling updates, PgBouncer pooling, and S3 WAL PITR.
 
-- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   Industry-standard open-source template for high-availability PostgreSQL clustering using etcd, Consul, or Kubernetes DCS for automated leader election and zero-data-loss failover.
 
-- **[MariaDB Server (`MariaDB/server`)](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB Server (`MariaDB/server`)](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   High-performance open-source relational database featuring Galera Cluster multi-master synchronous replication, ColumnStore analytical engine, and temporal tables.
 
-- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   Battle-tested open-source Kubernetes operator automating Patroni-backed PostgreSQL clusters with self-healing failover, automated backups, and connection pooling.
 
-- **[Microsoft DocumentDB (`microsoft/documentdb`)](https://github.com/microsoft/documentdb)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/documentdb?style=social&color=white)](https://github.com/microsoft/documentdb/stargazers)  
+- **[Microsoft DocumentDB (`microsoft/documentdb`)](https://github.com/microsoft/documentdb)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/documentdb?style=social&color=white)](https://github.com/microsoft/documentdb/stargazers)  
   Open-source (MIT) MongoDB-compatible document database engine built on PostgreSQL, delivering native BSON storage and vector search capabilities.
 
-- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Unified open-source Kubernetes DBaaS control plane managing production clusters across PostgreSQL, MySQL, MongoDB, Redis/Valkey, Kafka, ClickHouse, and Qdrant.
 
-- **[Apache Cloudberry (`apache/cloudberry`)](https://github.com/apache/cloudberry)** [![GitHub stars](https://img.shields.io/github/stars/apache/cloudberry?style=social&color=white)](https://github.com/apache/cloudberry/stargazers)  
+- **[Apache Cloudberry (`apache/cloudberry`)](https://github.com/apache/cloudberry)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cloudberry?style=social&color=white)](https://github.com/apache/cloudberry/stargazers)  
   Open-source Massively Parallel Processing (MPP) analytical data warehouse derived from PostgreSQL and Greenplum for enterprise petabyte-scale BI and SQL analytics.
 
-- **[Percona XtraDB Cluster (`percona/percona-xtradb-cluster`)](https://github.com/percona/percona-xtradb-cluster)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
+- **[Percona XtraDB Cluster (`percona/percona-xtradb-cluster`)](https://github.com/percona/percona-xtradb-cluster)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
   Enterprise-grade open-source drop-in replacement for MySQL featuring synchronous multi-master Galera replication, thread pooling, and enterprise observability/security enhancements.
 
 ---
