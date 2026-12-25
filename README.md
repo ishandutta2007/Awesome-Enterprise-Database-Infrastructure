@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Exadata Database Service & Autonomous Database](https://oracle.com)**  
-
-  Engineered cloud database infrastructure uniting Smart Scan storage servers, RDMA over Converged Ethernet (RoCE), Real Application Clusters (RAC), and self-tuning Autonomous Database automation.
-
-
-
-- **[Amazon RDS & Amazon Aurora](https://amazon.com)**  
-
-  Industry-standard managed relational database cloud supporting PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, and cloud-native Aurora with distributed storage and Multi-AZ failover.
-
-
-
-- **[Azure SQL Managed Instance & Azure Cosmos DB](https://microsoft.com)**  
-
-  Fully managed, evergreen SQL Server and globally distributed multi-model database services offering automated patching, instance pools, and 99.999% multi-region availability.
-
-
-
-- **[Google Cloud SQL & AlloyDB for PostgreSQL](https://google.com)**  
-
-  Managed enterprise database infrastructure combining Cloud SQL with AlloyDB's disaggregated storage-compute architecture, columnar engine acceleration, and Vertex AI integration.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Cloud data warehouse and enterprise database platform separating compute and storage for elastic multi-cluster concurrency, Hybrid Tables (Unistore OLTP), and cross-cloud data sharing.
-
-
-
-- **[MongoDB Atlas](https://mongodb.com)**  
-
-  Global multi-cloud document database platform providing automated sharded clusters, multi-region replica sets, Atlas Vector Search, and enterprise security controls.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Distributed SQL database infrastructure engineered for geo-partitioned data residency, active-active multi-region writes, serializable ACID transactions, and zero-downtime upgrades.
-
-
-
-- **[IBM Db2 on Cloud](https://ibm.com)**  
-
-  Enterprise-grade managed relational database delivering BLU Acceleration in-memory columnar processing, high-availability disaster recovery (HADR), and independent compute/storage scaling.
-
-
-
-- **[SAP HANA Cloud](https://sap.com)**  
-
-  In-memory multi-model cloud database unifying HTAP transactional and analytical processing, spatial/graph engines, and native integration across SAP enterprise applications.
-
-
-
-- **[Teradata VantageCloud](https://teradata.com)**  
-
-  Hybrid and multi-cloud enterprise data warehouse infrastructure built for high-concurrency MPP SQL workloads, workload management (TASM), and ClearScape in-database analytics.
+| Product | Description | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Exadata Database Service & Autonomous Database](https://oracle.com)** | Engineered cloud database infrastructure uniting Smart Scan storage servers, RDMA over Converged Ethernet (RoCE), Real Application Clusters (RAC), and self-tuning Autonomous Database automation. | Starts at **$0.336/ECPU-hour** (License Included) or **$0.0807/ECPU-hour** (BYOL) + **$0.0299/GB/month** storage; Developer instance at **$0.0391/hour** | **Always Free:** 2 Autonomous Database instances, 20 GB storage per instance, max 30 simultaneous sessions; plus **$300 in free credits for 30 days** |
+| **[Amazon RDS & Amazon Aurora](https://amazon.com)** | Industry-standard managed relational database cloud supporting PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, and cloud-native Aurora with distributed storage and Multi-AZ failover. | **Aurora Serverless v2:** starts at **$0.06/hour** (0.5 ACU min at $0.12/ACU-hour) + **$0.10/GB-month** storage; **Provisioned:** starts around **$0.26/hour** | **RDS Free Tier (12 months):** 750 hours/month of `db.t3.micro`/`db.t4g.micro`; **Aurora:** **$100–$200 in AWS credits** for up to 12 months; **Aurora DSQL:** 100,000 DPUs & 1 GB storage/month (Always Free) |
+| **[Azure SQL Managed Instance & Azure Cosmos DB](https://microsoft.com)** | Fully managed, evergreen SQL Server and globally distributed multi-model database services offering automated patching, instance pools, and 99.999% multi-region availability. | **SQL Managed Instance:** starts around **$1,000/month** (General Purpose); **Cosmos DB:** starts at **$24–$25/month** (1,000 RU/s) | **SQL MI (12 months):** 720 vCore hours/month & 64 GB storage (1 instance/subscription); **Cosmos DB (Lifetime Free Tier):** 1,000 RU/s & 25 GB storage/account |
+| **[Google Cloud SQL & AlloyDB for PostgreSQL](https://google.com)** | Managed enterprise database infrastructure combining Cloud SQL with AlloyDB's disaggregated storage-compute architecture, columnar engine acceleration, and Vertex AI integration. | **AlloyDB:** starts at **$0.066/vCPU-hour** + **$0.0112/GB-hour** RAM + **$0.30/GB-month** storage; **AlloyDB Express:** ~$0.115/CU-hour | **AlloyDB Express (12 months):** 50 Compute Units & 2 GB storage/month; **30-day free trial cluster**; plus **$300 GCP credits for 90 days** |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Cloud data warehouse and enterprise database platform separating compute and storage for elastic multi-cluster concurrency, Hybrid Tables (Unistore OLTP), and cross-cloud data sharing. | **Standard Edition:** starts at **$2.00/credit** (on-demand) + **$23/TB/month** storage | **30-day free trial:** **$400 in free usage credits** (no credit card required) |
+| **[MongoDB Atlas](https://mongodb.com)** | Global multi-cloud document database platform providing automated sharded clusters, multi-region replica sets, Atlas Vector Search, and enterprise security controls. | **Flex Tier:** starts at **$8/month** ($0.011/hour, capped at $30/month); **Dedicated (M10):** starts at **$57–$60/month** (~$0.08/hour, 10 GB storage) | **M0 Free Cluster (Always Free):** 512 MB storage, shared RAM/vCPU, max 100 ops/sec & 500 connections (auto-pauses after 30 days idle) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Distributed SQL database infrastructure engineered for geo-partitioned data residency, active-active multi-region writes, serializable ACID transactions, and zero-downtime upgrades. | **Basic (Serverless):** starts at **$0/month** (pay-as-you-go above free limits, scales to zero) | **Always Free (Basic):** 50 million Request Units (RUs) & 10 GiB storage per month |
+| **[IBM Db2 on Cloud](https://ibm.com)** | Enterprise-grade managed relational database delivering BLU Acceleration in-memory columnar processing, high-availability disaster recovery (HADR), and independent compute/storage scaling. | **Standard Plan:** starts at **$99/month** (billed hourly); **Enterprise Plan:** starts at **$946–$969/month** | **Lite Plan (Always Free):** 200 MB storage, max 15 simultaneous connections, 1 schema (requires manual reactivation every 30 days) |
+| **[SAP HANA Cloud](https://sap.com)** | In-memory multi-model cloud database unifying HTAP transactional and analytical processing, spatial/graph engines, and native integration across SAP enterprise applications. | Starts at **€0.75–$1.00/Capacity Unit/month** (billed via Capacity Units based on T-shirt sizing) | **30-day free trial:** shared-tenant environment with sample data & limited features; **SAP BTP `hana-free`:** permanent free tier with restricted storage/memory for non-production |
+| **[Teradata VantageCloud](https://teradata.com)** | Hybrid and multi-cloud enterprise data warehouse infrastructure built for high-concurrency MPP SQL workloads, workload management (TASM), and ClearScape in-database analytics. | Starts at **$4.80–$6.00+/hour** (cloud instances) or **~$9,000/month** (Enterprise, billed annually) + **$23/TB/month** storage | **30-day cloud trial** (via invitation/marketplace); **ClearScape Analytics Experience:** free ephemeral sandbox with JupyterLab & restricted Vantage instance for demos/testing |
 
 
 
