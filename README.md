@@ -147,6 +147,17 @@ Contributions are welcome! Please open a Pull Request or Issue to:
 
 ---
 
+## 💖 Support
+
+Thank you for checking out **Awesome Enterprise Database Infrastructure**! If you found this directory helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your team, fellow DBAs, SREs, and platform engineers
+
+If you'd like to support ongoing curation and maintenance, you can also buy me a coffee via the **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)**.
+
+---
+
 ## ⚠️ Disclaimer
 
 Pricing, free-tier limits, and company revenue/valuation figures are compiled from publicly available sources as of late 2026 and are subject to change. Always verify current rates on the respective vendor's official pricing page.
